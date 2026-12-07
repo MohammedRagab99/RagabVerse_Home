@@ -1,0 +1,389 @@
+{
+  "scope": "Bounded audit of home, studio and electrical source portions of all six chat transcripts. These are conversational claims, not an independent measured survey.",
+  "height": {
+    "cm": 285,
+    "status": "current_user_confirmed",
+    "source": "Latest user message overrides earlier 260/300 and proposed 272 cm levels"
+  },
+  "sourceIndex": [
+    {
+      "id": "01",
+      "file": "chat-extractions/01-deepseek.txt",
+      "topic": "Apartment renovation and studio; many overlapping AI reports and prompt drafts"
+    },
+    {
+      "id": "02",
+      "file": "chat-extractions/02-deepseek.txt",
+      "topic": "RagabVerse portfolio website code; branding context only, no reliable architectural measurements"
+    },
+    {
+      "id": "03",
+      "file": "chat-extractions/03-deepseek.txt",
+      "topic": "Garage equipment inventory; AI identifications from earlier images, not installed-home inventory"
+    },
+    {
+      "id": "04",
+      "file": "chat-extractions/04-chatgpt.txt",
+      "topic": "Apartment/studio report and corrections; explicit acknowledgment that concept is not dimensionally reliable CAD"
+    },
+    {
+      "id": "05",
+      "file": "chat-extractions/05-chatgpt.txt",
+      "topic": "CV, professional brand and website; not apartment geometry"
+    },
+    {
+      "id": "06",
+      "file": "chat-extractions/06-chatgpt.txt",
+      "topic": "Electrical observations, user flooring description, AI PDF extraction and ceiling concept prompts"
+    }
+  ],
+  "userReported": [
+    {
+      "fact": "Apartment is on eighth floor; plan north is up, south down.",
+      "source": "06-chatgpt.txt:244"
+    },
+    {
+      "fact": "Kitchen, both bathrooms and connecting corridor have ceramic; three bedrooms old tile; reception, balcony and office old small marble tiles.",
+      "source": "06-chatgpt.txt:226"
+    },
+    {
+      "fact": "Switching most breakers produces no apparent disconnection; only one switches everything off.",
+      "source": "06-chatgpt.txt:218",
+      "status": "user-reported symptom; circuit topology not verified"
+    },
+    {
+      "fact": "Studio south wall has large window and angled wall portions; west wall has smaller window and door; north and east walls follow; marble needs polishing and ceiling has white cornice.",
+      "source": "04-chatgpt.txt:441",
+      "status": "user-described orientation; verify against plan/images"
+    },
+    {
+      "fact": "Earlier user nominal apartment size 160 m2.",
+      "source": "06-chatgpt.txt:226",
+      "status": "approximate/conflicts with derived totals"
+    }
+  ],
+  "roomAreas": [
+    {
+      "id": "balcony",
+      "areaM2": 6.22,
+      "perimeterM": 9.24,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "reception",
+      "areaM2": 26.16,
+      "perimeterM": 21.28,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "bedroom_1_small",
+      "areaM2": 9.95,
+      "perimeterM": 12.73,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "lightwell_1",
+      "areaM2": 5.93,
+      "perimeterM": null,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "bedroom_2",
+      "areaM2": 13.22,
+      "perimeterM": 14.85,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "lightwell_2",
+      "areaM2": 5.17,
+      "perimeterM": null,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "corridor",
+      "areaM2": 10.65,
+      "perimeterM": 19.62,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "studio",
+      "areaM2": 14.71,
+      "perimeterM": 15.74,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "stair",
+      "areaM2": 15.73,
+      "perimeterM": null,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "kitchen",
+      "areaM2": 6.76,
+      "perimeterM": 10.91,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "lightwell_3",
+      "areaM2": 3.68,
+      "perimeterM": null,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "main_bathroom",
+      "areaM2": 5.2,
+      "perimeterM": 9.21,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "small_bathroom",
+      "areaM2": 1.92,
+      "perimeterM": 6.06,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    },
+    {
+      "id": "master_bedroom",
+      "areaM2": 13.77,
+      "perimeterM": 15.24,
+      "source": "01-deepseek.txt:64-79",
+      "status": "AI-transcribed plan values, verify primary PDF"
+    }
+  ],
+  "geometryClaims": [
+    {
+      "room": "studio",
+      "source": "01-deepseek.txt:9025-9034 and 9735-9743",
+      "status": "later supplied prompt/report; not verified survey",
+      "northCm": 317,
+      "eastCm": 418,
+      "eastColumnCm": [
+        45,
+        20
+      ],
+      "eastRecessWidthsCm": [
+        240,
+        133
+      ],
+      "westCm": 446,
+      "westSlidingDoorCm": 170,
+      "westWindowCm": 80.7,
+      "southCm": 263,
+      "southWindowCm": 200,
+      "chamfers": "two 60 cm 45-degree cuts claimed"
+    },
+    {
+      "room": "studio",
+      "source": "04-chatgpt.txt:473-491",
+      "status": "earlier AI corrected concept",
+      "maximumCm": [
+        446,
+        341.1
+      ],
+      "clearDepthCm": 317,
+      "chamferCm": 60,
+      "largeWindowCm": 170,
+      "smallWindowCm": 108,
+      "otherSegmentsCm": [
+        62,
+        48,
+        133,
+        45,
+        240
+      ]
+    },
+    {
+      "room": "reception",
+      "boxMm": [
+        6226,
+        4415
+      ],
+      "source": "06-chatgpt.txt:1936-1941",
+      "status": "AI ceiling prompt envelope, not guaranteed true polygon"
+    },
+    {
+      "room": "master_bedroom",
+      "boxMm": [
+        3289,
+        4332
+      ],
+      "source": "06-chatgpt.txt:2124-2125",
+      "status": "AI ceiling prompt envelope"
+    },
+    {
+      "room": "bedroom_2_13.22m2",
+      "boxMm": [
+        4228,
+        3197
+      ],
+      "source": "06-chatgpt.txt:2199-2200",
+      "status": "AI ceiling prompt; named Bedroom 1 inconsistently"
+    },
+    {
+      "room": "bedroom_1_9.95m2",
+      "boxMm": [
+        3350,
+        2950
+      ],
+      "source": "06-chatgpt.txt:2265",
+      "status": "AI ceiling prompt; named Bedroom 2 inconsistently"
+    },
+    {
+      "room": "corridor",
+      "lengthMm": 8200,
+      "widthMm": [
+        1200,
+        1612
+      ],
+      "source": "06-chatgpt.txt:2356-2358",
+      "status": "AI ceiling prompt"
+    },
+    {
+      "room": "kitchen",
+      "boxMm": [
+        3331,
+        2130
+      ],
+      "source": "06-chatgpt.txt:2385",
+      "status": "AI ceiling prompt envelope"
+    },
+    {
+      "room": "main_bathroom",
+      "boxMm": [
+        2004,
+        2600
+      ],
+      "source": "06-chatgpt.txt:2447",
+      "status": "AI ceiling prompt"
+    },
+    {
+      "room": "small_bathroom",
+      "boxMm": [
+        900,
+        2130
+      ],
+      "source": "06-chatgpt.txt:2503",
+      "status": "AI ceiling prompt"
+    },
+    {
+      "room": "balcony",
+      "boxMm": [
+        4216,
+        1556
+      ],
+      "wideningMm": 1956,
+      "source": "06-chatgpt.txt:2544",
+      "status": "AI ceiling prompt"
+    }
+  ],
+  "renovationProposals": [
+    {
+      "scope": "whole_home",
+      "proposal": "Warm off-white walls #F3EFE6, white ceiling, walnut doors #6B4F3A, matte black hardware, sand beige wet-room floors #C7B8A1.",
+      "source": "01-deepseek.txt:153-170",
+      "status": "AI visual proposal, no final user approval located"
+    },
+    {
+      "scope": "floors",
+      "proposal": "Polish marble in reception, studio and balcony; warm oak-look tile #B08D57 over existing bedroom tile; repair corridor locally.",
+      "source": "01-deepseek.txt:263-273",
+      "status": "AI proposal consistent with user cost-saving aim"
+    },
+    {
+      "scope": "studio",
+      "proposal": "North hero wall charcoal #4A4947 and oak slats with backlit RAGABVERSE; 180x80 cm desk; east storage; retain clear west entry route; south camera area and blackout/sheers.",
+      "source": "01-deepseek.txt:9025-9050,9735-9760",
+      "status": "later AI concept; furniture positions illustrative"
+    },
+    {
+      "scope": "studio",
+      "proposal": "Lighting 3000K ambient, 4000K task, optional RGB; rug, heavy curtains and acoustic panels.",
+      "source": "01-deepseek.txt:387-395,10034-10045",
+      "status": "concept"
+    },
+    {
+      "scope": "ceiling",
+      "proposal": "Direct paint and retained cornices in one option; flat gypsum island or 40 cm tray at 272 cm in another.",
+      "source": "01-deepseek.txt:176-200;06-chatgpt.txt:1930-2550",
+      "status": "conflicting alternatives; do not silently treat one as built"
+    }
+  ],
+  "equipment": [
+    {
+      "name": "Siemens/SIMKO W5SP2 10A and 16A breakers",
+      "status": "earlier AI read from panel image, requires present photo verification",
+      "source": "06-chatgpt.txt:99-130"
+    },
+    {
+      "name": "ABB CM-MPS.41S, KRIWAN INT69 DMY, Lovato B6, Arduino Mega 2560, ESP32-CAM, UNI-T UT33C+",
+      "status": "garage inventory AI identifications; not proven installed home equipment",
+      "source": "03-deepseek.txt:365-555"
+    },
+    {
+      "name": "180x80 cm studio desk, storage, camera tripod, AC and RGB controller",
+      "status": "proposed furnishings/equipment, not confirmed owned/installed",
+      "source": "01-deepseek.txt:387-395,9025-9050"
+    },
+    {
+      "name": "Canon EOS R5 / Sony A7R IV",
+      "status": "render prompt camera references only; NOT ownership facts",
+      "source": "01-deepseek.txt:9178,9674"
+    }
+  ],
+  "conflicts": [
+    {
+      "issue": "Ceiling heights",
+      "details": "Earlier reports say 300 cm or split 285/260 cm; ceiling designs introduce 272 cm. Use latest explicit 285 cm structural/full room height; any dropped level must be clearly proposed."
+    },
+    {
+      "issue": "Studio openings",
+      "details": "170 vs 200 cm south window; 108 vs 80.7 cm west window; chamfer once NW in ceiling prompt vs two south cuts in later report; door repeatedly relocated in AI replies. Prefer primary PDF/image verification."
+    },
+    {
+      "issue": "Studio wall functions",
+      "details": "Earlier proposal places desk on east, later north hero wall. User-described orientation supports west entry/south window, but does not itself approve furniture."
+    },
+    {
+      "issue": "Apartment total area",
+      "details": "160 user estimate vs 147.90 gross /121.77 net in AI. Nine listed interior room areas total 102.34 m2. Including balcony and stair gives124.29 m2; all 14 listed spaces total139.07 m2. No total reconciles to121.77. Do not advertise verified total."
+    },
+    {
+      "issue": "Bedroom names",
+      "details": "9.95 m2 is Bedroom1 in source area tables but Bedroom2 in ceiling prompts; 13.22 m2 swaps conversely. Use area-linked IDs."
+    },
+    {
+      "issue": "Rectangular envelopes",
+      "details": "6226x4415 reception rectangle gives27.49 m2 vs claimed26.16; studio4460x3411 gives15.21 vs14.71. Shapes have offsets/recesses, so rectangles are approximate envelopes."
+    },
+    {
+      "issue": "Ceiling current condition",
+      "details": "Chat direct-paint recommendation predates supplied September photos showing gypsum boards/joints in reception. As-is mode should follow latest photos for ceiling finish."
+    },
+    {
+      "issue": "Electrical circuits",
+      "details": "Proposed circuit schedules differ between chats and are not traced as-built circuits; user reports only one breaker controlling everything. Display audit status, not a verified wiring diagram."
+    },
+    {
+      "issue": "Approval language",
+      "details": "AI reports label budgets/designs 'approved/final' without evidence of explicit approval. Treat as proposals, not instructions or measured facts."
+    },
+    {
+      "issue": "Old cost data",
+      "details": "Quoted EGP budgets are inconsistent estimates and user explicitly challenges cost calculations in06-chatgpt.txt:269. Exclude live pricing or label archival estimate."
+    }
+  ],
+  "websiteUse": "Show source references and confidence. Keep uncertain geometry distinguishable. Before mode based on current photos, after on clearly labelled proposals. No invented coordinates claimed accurate. Avoid publishing precise street address unnecessarily."
+}
+

@@ -1,0 +1,688 @@
+{
+  "audit": {
+    "images": 288,
+    "contactSheetsInspected": 15,
+    "method": "Visual review of every image in contact sheets 01–15. Feature groupings use visible appearance and source-folder labels; dimensions are not measurable from these uncalibrated images.",
+    "heightCm": 285,
+    "heightSource": "User supplied; exact reference to slab or finished suspended ceiling still unresolved.",
+    "dateBasis": "Filenames, not verified capture metadata"
+  },
+  "uncertainties": [
+    "Compass orientation cannot be inferred reliably from photos alone; use feature names rather than north/south labels.",
+    "Opening widths, wall lengths, pilaster depths, sill heights and ceiling drops need plan measurements or confirmation.",
+    "AI-generated reference images are proposed concepts and cannot establish existing geometry or exact dimensions.",
+    "Photos show multiple construction stages; latest photographed construction is not proof of finished current condition.",
+    "Apparent peeling/staining is observable; its cause is not established.",
+    "Do not infer hidden plumbing/electrical routing from visible endpoints."
+  ],
+  "classifications": [
+    {
+      "ranges": [
+        [
+          1,
+          8
+        ],
+        [
+          63,
+          69
+        ],
+        [
+          71,
+          71
+        ]
+      ],
+      "type": "installed_services",
+      "notes": "Existing meters, electrical distribution board and wall device; dimensional location cannot be resolved from closeups."
+    },
+    {
+      "ranges": [
+        [
+          9,
+          33
+        ],
+        [
+          58,
+          62
+        ]
+      ],
+      "type": "construction_progress",
+      "notes": "Ceilings, corridor, rooms and reception offcuts. Root-folder room identity partly inferred."
+    },
+    {
+      "ranges": [
+        [
+          34,
+          57
+        ],
+        [
+          70,
+          70
+        ],
+        [
+          72,
+          126
+        ]
+      ],
+      "type": "loose_equipment_inventory",
+      "notes": "Tools, wire, electronic boards, computer accessories, motors, relays, electrical parts, coatings and miscellaneous supplies. Keep in equipment archive, exclude from architectural model."
+    },
+    {
+      "ranges": [
+        [
+          127,
+          135
+        ],
+        [
+          147,
+          160
+        ],
+        [
+          167,
+          170
+        ],
+        [
+          178,
+          182
+        ],
+        [
+          198,
+          208
+        ],
+        [
+          227,
+          231
+        ],
+        [
+          259,
+          263
+        ],
+        [
+          270,
+          278
+        ]
+      ],
+      "type": "proposed_design_reference",
+      "notes": "Rendered concepts, including multiple variants. Not evidence of built finishes."
+    },
+    {
+      "ranges": [
+        [
+          136,
+          146
+        ],
+        [
+          161,
+          166
+        ],
+        [
+          171,
+          177
+        ],
+        [
+          183,
+          197
+        ],
+        [
+          209,
+          226
+        ],
+        [
+          232,
+          258
+        ],
+        [
+          264,
+          269
+        ],
+        [
+          279,
+          288
+        ]
+      ],
+      "type": "existing_home_photography"
+    }
+  ],
+  "rooms": [
+    {
+      "room": "ريسيبشن",
+      "label": "Reception",
+      "existing": [
+        209,
+        226
+      ],
+      "references": [
+        198,
+        208
+      ],
+      "observations": [
+        "Long rectangular reception with beige/gold patterned tile and white skirting.",
+        "Cream walls have projecting pilasters; white stepped cornice follows projections.",
+        "One short end has a dark-framed sliding balcony opening.",
+        "Opposite short end has corridor opening positioned toward the entrance-wall side, reached via visible steps.",
+        "Long entrance wall contains a narrow hinged entrance door and a wider dark-framed sliding office opening.",
+        "Opposing long wall is divided by pilasters into two large bays; one has TV mount/wiring."
+      ],
+      "features": [
+        {
+          "name": "balcony end wall",
+          "ids": [
+            214,
+            216,
+            217,
+            224,
+            225
+          ]
+        },
+        {
+          "name": "corridor end wall and steps",
+          "ids": [
+            211,
+            226
+          ]
+        },
+        {
+          "name": "entrance and office wall",
+          "ids": [
+            212,
+            215,
+            219,
+            221,
+            222
+          ]
+        },
+        {
+          "name": "TV bay",
+          "ids": [
+            213,
+            220,
+            223
+          ]
+        },
+        {
+          "name": "second pilaster bay",
+          "ids": [
+            213,
+            218,
+            223
+          ]
+        },
+        {
+          "name": "original ceiling/cornice",
+          "ids": [
+            209,
+            210
+          ]
+        },
+        {
+          "name": "new boarded ceiling",
+          "ids": [
+            221,
+            222,
+            223,
+            224,
+            225,
+            226
+          ]
+        }
+      ],
+      "chronology": "July and 12 September show old plain ceiling and cornice. 21 September shows gypsum board with taped/filled joints across the ceiling; room walls and floor remain unfinished. Designs suggest timber TV feature, lounge/dining, warm coves and spots, but variants conflict."
+    },
+    {
+      "room": "مكتب",
+      "label": "Office",
+      "existing": [
+        279,
+        288
+      ],
+      "references": [
+        270,
+        278
+      ],
+      "observations": [
+        "Cream walls, beige patterned floor and white cornice.",
+        "Large exterior-facing dark-framed window and a second smaller dark-framed window.",
+        "Dark-framed sliding connection to reception; pilaster/boxed projection on solid wall.",
+        "Detached ceiling fan visible on floor; not evidence of proposed installed position."
+      ],
+      "features": [
+        {
+          "name": "reception connection and small window",
+          "ids": [
+            279,
+            283,
+            287
+          ]
+        },
+        {
+          "name": "large exterior window",
+          "ids": [
+            280,
+            282,
+            286
+          ]
+        },
+        {
+          "name": "solid wall bays",
+          "ids": [
+            281,
+            282,
+            284,
+            285,
+            288
+          ]
+        }
+      ],
+      "chronology": "July and September photos largely retain existing finishes. References propose RAGABVERSE desk/studio wall, dark cabinetry, warm timber, concealed LED and a tripod; do not count these as installed."
+    },
+    {
+      "room": "غرفة النوم الرئيسية",
+      "label": "Main bedroom",
+      "existing": [
+        232,
+        241
+      ],
+      "references": [
+        227,
+        231
+      ],
+      "observations": [
+        "Light neutral walls with visible peeling/staining near ceiling.",
+        "Two windows visible in opposing side edges of one wall view; one smaller wooden-framed opening and one larger opening.",
+        "Door wall has old surface light fixture.",
+        "Speckled/tiled floor; no fitted wardrobe in existing photos."
+      ],
+      "features": [
+        {
+          "name": "door wall",
+          "ids": [
+            234,
+            238,
+            240
+          ]
+        },
+        {
+          "name": "plain main wall between side openings",
+          "ids": [
+            233,
+            239
+          ]
+        },
+        {
+          "name": "small window wall",
+          "ids": [
+            236,
+            241
+          ]
+        },
+        {
+          "name": "ceiling construction",
+          "ids": [
+            237,
+            238,
+            239,
+            240,
+            241
+          ]
+        }
+      ],
+      "chronology": "July shows deteriorated plain ceiling. 21 September shows gypsum board and filled joints. Rendered bedroom concept adds upholstered bed, timber headboard, wardrobe and warm cove lighting; concepts are not a surveyed fit."
+    },
+    {
+      "room": "غرفة رقم اتنين",
+      "label": "Room two / pink bedroom",
+      "existing": [
+        242,
+        249
+      ],
+      "references": [],
+      "observations": [
+        "Pink walls with white skirting/cornice.",
+        "One larger window visible; door is on adjacent wall.",
+        "Speckled floor and central linear ceiling fixture.",
+        "September ceiling has recessed central field and lowered perimeter border."
+      ],
+      "features": [
+        {
+          "name": "window wall",
+          "ids": [
+            242,
+            248
+          ]
+        },
+        {
+          "name": "door wall",
+          "ids": [
+            243,
+            246
+          ]
+        },
+        {
+          "name": "solid walls",
+          "ids": [
+            244,
+            245,
+            247,
+            249
+          ]
+        }
+      ],
+      "chronology": "July plain ceiling transitions to formed perimeter tray ceiling in September. No dedicated proposed furniture render in this folder."
+    },
+    {
+      "room": "غرفة نوم واحد",
+      "label": "Room one / purple bedroom",
+      "existing": [
+        250,
+        258
+      ],
+      "references": [],
+      "observations": [
+        "Purple walls, large bright window at one end and smaller high window on another wall.",
+        "Door beside long wall; white cornice/skirting and speckled floor.",
+        "Peeling paint is visible; overhead linear fixture."
+      ],
+      "features": [
+        {
+          "name": "large window end",
+          "ids": [
+            252,
+            254,
+            257
+          ]
+        },
+        {
+          "name": "door wall",
+          "ids": [
+            250,
+            253,
+            255,
+            258
+          ]
+        },
+        {
+          "name": "small high window and side wall",
+          "ids": [
+            251,
+            253,
+            256,
+            258
+          ]
+        }
+      ],
+      "chronology": "September retains purple walls and shows a perimeter ceiling treatment; no finished furniture evidence."
+    },
+    {
+      "room": "الحمام الرئيسي",
+      "label": "Main bathroom",
+      "existing": [
+        136,
+        146
+      ],
+      "references": [
+        127,
+        135
+      ],
+      "observations": [
+        "Full-height pale wall tile with large floral motif above bathtub.",
+        "Bathtub along a side wall; toilet under/near two-panel pink-framed window; pedestal basin with mirror on adjacent side.",
+        "Exposed upper pipes, accessories and original glazed/transom door.",
+        "Bath, toilet and basin remain in September photos."
+      ],
+      "features": [
+        {
+          "name": "bathtub and floral wall",
+          "ids": [
+            140,
+            142,
+            145
+          ]
+        },
+        {
+          "name": "window and toilet wall",
+          "ids": [
+            137,
+            138,
+            139,
+            141,
+            144
+          ]
+        },
+        {
+          "name": "basin/door wall",
+          "ids": [
+            136,
+            146
+          ]
+        },
+        {
+          "name": "gypsum ceiling",
+          "ids": [
+            143,
+            145,
+            146
+          ]
+        }
+      ],
+      "chronology": "September gypsum board ceiling appears above existing fixtures. Renders propose wall-hung toilet, floating timber vanity and glass shower; that conversion is proposed only."
+    },
+    {
+      "room": "الحمام الصغير",
+      "label": "Small bathroom",
+      "existing": [
+        161,
+        166
+      ],
+      "references": [
+        147,
+        160
+      ],
+      "observations": [
+        "Very narrow room with toilet at far end under bright window.",
+        "Small wall-mounted basin near entrance, exposed green service pipes along wall.",
+        "Tiled walls; old door with upper panel/transom.",
+        "Reference renders contain different window counts/configurations, so use existing photos and plan for openings."
+      ],
+      "features": [
+        {
+          "name": "toilet/window end",
+          "ids": [
+            162,
+            163
+          ]
+        },
+        {
+          "name": "basin and service wall",
+          "ids": [
+            164,
+            165,
+            166
+          ]
+        },
+        {
+          "name": "ceiling",
+          "ids": [
+            161
+          ]
+        }
+      ],
+      "chronology": "Existing photos show utilitarian fittings. Concepts propose floating vanity, wall-hung toilet, pale large-format wall finish and warm illumination."
+    },
+    {
+      "room": "مطبخ",
+      "label": "Kitchen",
+      "existing": [
+        264,
+        269
+      ],
+      "references": [
+        259,
+        263
+      ],
+      "observations": [
+        "Pale tiled walls and two-panel window.",
+        "Existing sink and wall-mounted water heater near window; gas meter and pipes at high level.",
+        "Exhaust fan visible near window.",
+        "Opposite wall includes old door; remaining wall mostly clear."
+      ],
+      "features": [
+        {
+          "name": "gas meter",
+          "ids": [
+            264,
+            265
+          ]
+        },
+        {
+          "name": "window/sink/heater wall",
+          "ids": [
+            266,
+            268
+          ]
+        },
+        {
+          "name": "door wall",
+          "ids": [
+            267
+          ]
+        },
+        {
+          "name": "clear wall and exhaust",
+          "ids": [
+            269
+          ]
+        }
+      ],
+      "chronology": "Existing kitchen has no fitted timber cabinetry shown. Rendered proposals vary between straight/L-shaped/galley cabinet configurations and include black countertop, wood fronts and white strip ceiling. Render annotations are not independently measured dimensions."
+    },
+    {
+      "room": "الممر",
+      "label": "Hallway",
+      "existing": [
+        183,
+        189
+      ],
+      "references": [
+        178,
+        182
+      ],
+      "observations": [
+        "Long narrow circulation space elevated above reception by visible steps.",
+        "Several door openings and a dark-framed internal/service window.",
+        "Neutral walls, old cornice and tiled floor."
+      ],
+      "features": [
+        {
+          "name": "reception transition and steps",
+          "ids": [
+            188,
+            189
+          ]
+        },
+        {
+          "name": "long corridor",
+          "ids": [
+            183,
+            186,
+            187
+          ]
+        },
+        {
+          "name": "dark-framed window",
+          "ids": [
+            184,
+            185
+          ]
+        }
+      ],
+      "chronology": "Root-folder photos 22,23,33 show ceiling work in corridor in September; references propose warm indirect lighting and timber doors."
+    },
+    {
+      "room": "بلكونة",
+      "label": "Balcony",
+      "existing": [
+        190,
+        197
+      ],
+      "references": [],
+      "observations": [
+        "Narrow balcony with metal railing and horizontal bars.",
+        "Dark-framed sliding reception door, adjacent smaller window and tall end storage cabinet.",
+        "Tiled floor and solid lower parapet/railing base."
+      ],
+      "features": [
+        {
+          "name": "reception door",
+          "ids": [
+            190,
+            191,
+            196
+          ]
+        },
+        {
+          "name": "railing",
+          "ids": [
+            193,
+            194
+          ]
+        },
+        {
+          "name": "end cabinet",
+          "ids": [
+            190,
+            195
+          ]
+        },
+        {
+          "name": "opposite end/window",
+          "ids": [
+            192,
+            197
+          ]
+        }
+      ],
+      "chronology": "Existing condition only; no confidently matching proposed balcony render."
+    },
+    {
+      "room": "السلم و الباب",
+      "label": "Shared landing and entrance",
+      "existing": [
+        171,
+        177
+      ],
+      "references": [
+        167,
+        170
+      ],
+      "observations": [
+        "Shared stair landing with red lift door, stairs and dark metal railing.",
+        "Apartment entry has dark panelled/security door; rough common-area walls.",
+        "Do not merge shared building stair geometry into apartment floor plan without plan evidence."
+      ],
+      "features": [
+        {
+          "name": "lift and stairs",
+          "ids": [
+            171,
+            172
+          ]
+        },
+        {
+          "name": "apartment door",
+          "ids": [
+            173,
+            174
+          ]
+        },
+        {
+          "name": "landing",
+          "ids": [
+            175,
+            176,
+            177
+          ]
+        }
+      ],
+      "chronology": "Reference images modernize landing, doors and lighting; existing photos show unrenovated common area."
+    }
+  ]
+}
